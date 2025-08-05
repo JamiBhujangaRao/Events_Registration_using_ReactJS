@@ -1,0 +1,33 @@
+.app-container {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  font-family: Roboto;
+}
+.title {
+  color: white;
+}
+.events-section {
+  width: 55vw;
+  background-color: #3a4b63;
+  padding-left: 10vw;
+}
+.ul-list {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+.activeEventDetails-section {
+  height: 100%;
+  align-self: flex-start;
+  max-width: 35vw;
+  margin: 05vw;
+  margin-top: 0;
+  background-color: white;
+  padding-right: 10vw;
+}

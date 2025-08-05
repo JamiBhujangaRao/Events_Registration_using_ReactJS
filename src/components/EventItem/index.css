@@ -1,0 +1,24 @@
+.event-container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  list-style: none;
+  margin: 10px;
+  border: 0;
+  background-color: transparent;
+}
+.event-image {
+  border-radius: 07px;
+  height: 20vh;
+}
+p {
+  margin-top: 0;
+  margin-bottom: 0;
+  color: white;
+  text-align: left;
+}
+.list-item{
+  list-style: none;
+  width: 45%;
+  margin: 5px;
+}
